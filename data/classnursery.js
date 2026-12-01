@@ -2,7 +2,7 @@ export const classnursery=[
   {id: 1,name:"Dishan Terang",phone:"+917086737598 ",class:"Nursery"},
   {id: 2,name:"Madhab Gowala ",phone:"+918474047633 ",class:"Nursery"},
   {id: 3,name:"Riyan Rahang ",phone:"+918099070585 ",class:"Nursery"},
-  {id: 4,name:"Pragyan Deka ",phone:"+9193950043361 ",class:"Nursery"},
+  {id: 4,name:"Pragyan Deka ",phone:"+919395004361 ",class:"Nursery"},
   {id: 5,name:"Roselina Rahang ",phone:"+918453372668 ",class:"Nursery"},
   {id: 6,name:"Jirsong Ranhang ",phone:"+916003797818 ",class:"Nursery"},
   {id: 7,name:"Mrinmoy Rahang ",phone:"+916001794503 ",class:"Nursery"},

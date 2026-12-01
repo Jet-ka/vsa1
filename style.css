@@ -52,6 +52,15 @@ body{
     min-width:600px;
 }
 
+/*  table hover*/
+
+.resultbox .table-hover tbody tr:hover > * {
+    background-color: rgb(17, 236, 218);
+    color: black;
+}
+
+
+/* table hover */
 
 .box4{
     /* border:1px solid red; */
@@ -74,7 +83,7 @@ body{
 
 
 .loginbox{
-    height:100dvh;
+    height:90vh;
     display:flex;
     justify-content: center;
     align-items: center;
