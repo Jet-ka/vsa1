@@ -25,6 +25,21 @@ body{
     background-color: white;
     padding:15px;
     box-shadow: 0 4px 8px rgba(223, 213, 213, 0.1);
+    
+}
+
+
+#teachername{
+    color: purple;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: larger;
+    font-weight: bolder;
+}
+.music{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
 }
 
  .box3{
@@ -83,7 +98,7 @@ body{
 
 
 .loginbox{
-    height:90vh;
+    height:80vh;
     display:flex;
     justify-content: center;
     align-items: center;

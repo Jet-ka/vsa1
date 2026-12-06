@@ -12,8 +12,8 @@ import {classix} from './data/classix.js';
 import {classx} from './data/classx.js';
 
 // for principal message by teachers 
-const codemgs=["a","b","c","d"];
-const randomnumber=Math.floor(Math.random()*4);
+const codemgs=["a","b","c","d","e","f"];
+const randomnumber=Math.floor(Math.random()*6);
 const code=codemgs[randomnumber];
 const d = new Date();
 const resultd= d.toDateString();
@@ -49,6 +49,10 @@ const element = document.querySelector('.box');
 const elementtwo=document.querySelector('.loginbox');
 const elementhree=document.getElementById("elthree");
 const verifybutton=document.getElementById('verify');
+ const audio = document.getElementById('myAudio');
+ const start=document.getElementById("start");
+ const stop= document.getElementById("stop");
+ const restart= document.getElementById("restart");
 
 verifybutton.addEventListener('click', function(){
     const enterv=passwordteacher.value.trim();
@@ -64,10 +68,14 @@ if(enterv==pass){
 
 const teachername=document.getElementById('teachername')
 
+alert("Let's relive our memories with Disha ma'am through music. Music end koribo stop button click koribo.")
 element.classList.remove('main');
 elementtwo.classList.add('new');
 elementhree.style.display="none";
-teachername.textContent=`Welcome ${nam} 😊`;
+//teachername.textContent=`Welcome ${nam} 😊`;
+teachername.textContent=`Farewell Disha ma'am 😔😔`;
+  audio.currentTime=17;
+audio.play();
 
 
 }else{
@@ -76,7 +84,26 @@ teachername.textContent=`Welcome ${nam} 😊`;
 
 
 
+
 })
+
+// audio control buuton start
+start.addEventListener("click", function(){
+    
+    audio.play();
+})
+
+stop.addEventListener("click", function(){
+    audio.pause();
+})
+
+restart.addEventListener("click", function(){
+    audio.currentTime=17;
+    audio.play();
+})
+
+
+//audio control button end
 
 // end
 
@@ -209,7 +236,7 @@ anchor.setAttribute("href", `https://wa.me/?text=${encodeURIComponent(message)}`
 
 // anchor.setAttribute("href", `https://wa.me/?text=${encodeURIComponent(message)}`);
 if(informations.length==0){
-  return  alert("Message bur di louk tar pisot saved koribo sir k dibo")
+  return  alert("Message bur di louk ,tar pisot saved koribo and sir k dibo")
 }
    alert(informations + " is/are saved");
 })
