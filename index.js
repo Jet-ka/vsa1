@@ -49,10 +49,10 @@ const element = document.querySelector('.box');
 const elementtwo=document.querySelector('.loginbox');
 const elementhree=document.getElementById("elthree");
 const verifybutton=document.getElementById('verify');
- const audio = document.getElementById('myAudio');
- const start=document.getElementById("start");
- const stop= document.getElementById("stop");
- const restart= document.getElementById("restart");
+// const audio = document.getElementById('myAudio');
+ //const start=document.getElementById("start");
+ //const stop= document.getElementById("stop");
+ //const restart= document.getElementById("restart");
 
 verifybutton.addEventListener('click', function(){
     const enterv=passwordteacher.value.trim();
@@ -68,14 +68,14 @@ if(enterv==pass){
 
 const teachername=document.getElementById('teachername')
 
-alert("Let's relive our memories with Disha ma'am through music. Music end koribo stop button click koribo.")
+//alert("Let's relive our memories with Disha ma'am through music. Music end koribo stop button click koribo.")
 element.classList.remove('main');
 elementtwo.classList.add('new');
 elementhree.style.display="none";
-//teachername.textContent=`Welcome ${nam} 😊`;
-teachername.textContent=`Farewell Disha ma'am 😔😔`;
-  audio.currentTime=17;
-audio.play();
+teachername.textContent=`Welcome ${nam} 😊`;
+//teachername.textContent=`Farewell Disha ma'am 😔😔`;
+ // audio.currentTime=17;
+//audio.play();
 
 
 }else{
@@ -88,19 +88,19 @@ audio.play();
 })
 
 // audio control buuton start
-start.addEventListener("click", function(){
+// start.addEventListener("click", function(){
     
-    audio.play();
-})
+//     audio.play();
+// })
 
-stop.addEventListener("click", function(){
-    audio.pause();
-})
+// stop.addEventListener("click", function(){
+//     audio.pause();
+// })
 
-restart.addEventListener("click", function(){
-    audio.currentTime=17;
-    audio.play();
-})
+// restart.addEventListener("click", function(){
+//     audio.currentTime=17;
+//     audio.play();
+// })
 
 
 //audio control button end
