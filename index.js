@@ -72,6 +72,7 @@ const teachername=document.getElementById('teachername')
 element.classList.remove('main');
 elementtwo.classList.add('new');
 elementhree.style.display="none";
+  new SakuraRain({ count: 120 });
 teachername.textContent=`Welcome ${nam} 😊`;
 //teachername.textContent=`Farewell Disha ma'am 😔😔`;
  // audio.currentTime=17;
